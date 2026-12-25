@@ -4,8 +4,6 @@
 
 I'm a BCA graduate who learns by building. My projects range from React dashboards to full stack apps that use the OpenAI API for chat, study notes and document search.
 
-I'm currently looking for a junior developer role or internship in Dubai or Abu Dhabi.
-
 ## Tech stack
 
 **Languages**
