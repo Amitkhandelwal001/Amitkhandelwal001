@@ -33,6 +33,7 @@ I'm a BCA graduate who learns by building. My projects range from React dashboar
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [Vince](https://github.com/Amitkhandelwal001/vince-voice-mentor) ([live demo](https://web-zeta-one-ljj9u2dru4.vercel.app)) | Voice mentor that reads your code during a call and gives hints, never the full answer | TypeScript, Next.js, Python, LiveKit, PostgreSQL, OpenAI |
 | [E-commerce Admin Dashboard](https://github.com/Amitkhandelwal001/Ecomm-website-) ([live demo](https://ecomm-website-pi.vercel.app)) | Manage products, orders and customers, with a revenue chart, global search and dark mode | React, React Router, CSS |
 | [ChaibookLM](https://github.com/Amitkhandelwal001/ChaibookLM) | Study app that turns uploaded documents into notes, flashcards and podcasts | TypeScript, React, Express, PostgreSQL, Qdrant, OpenAI |
 | [ChatGPT Clone](https://github.com/Amitkhandelwal001/chat-gpt-clone) | AI chat with login, saved history, pinned chats and branching into a new chat | TypeScript, React, Express, Prisma, PostgreSQL, Clerk |
